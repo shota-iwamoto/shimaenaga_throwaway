@@ -8,3 +8,4 @@
 - mnist_demo.py
 - ranking_demo.py
 
+## finance関連の追加
